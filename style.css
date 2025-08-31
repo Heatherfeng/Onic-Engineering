@@ -1,0 +1,41 @@
+.services {
+  padding: 40px;
+  text-align: center;
+}
+
+.service-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.service-item {
+  border: 1px solid #ddd;
+  padding: 20px;
+  width: 200px;
+  border-radius: 10px;
+}
+
+.service-item img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 10px;
+}
+
+#img {
+  width: 150px;
+  height: 75px;
+}
+
+#ser {
+  width: 100px;
+}
+
+#bg-blue-600 {
+  background-color: rgb(21, 21, 188);
+}
+
+#i {
+  width: 100px;
+}
